@@ -4,7 +4,7 @@ This is a small Go/PostgreSQL engineering case study about the separate lifetime
 of external identity, application-owned references, provider display data, and
 bounded write receipts.
 
-- Start with `README.md` and `docs/case-study.md`. Keep changes tied to their stated guarantees.
+- Start with `README.md` for local setup and `docs/case-study.md` for design decisions. Keep changes tied to their stated guarantees.
 - Run `make tools`, then `make verify` and `make demo`. PostgreSQL 18 binaries and Go 1.26.4 are required.
 - Use only the disposable database wrapper. Never substitute an existing database URL, credentials, or a shared database. Integration tests require the wrapper and fail when it is absent.
 - Edit SQL in `db/queries` and `db/migrations`; run `make generate` to update `internal/db/queries`. Do not hand-edit generated code.
